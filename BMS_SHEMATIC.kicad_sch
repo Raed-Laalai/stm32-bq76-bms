@@ -1,0 +1,946 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "102d558f-e957-4fe0-80d2-bf1f87bf2ce9")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 209.55 69.85) (xy 220.98 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d61cf27-ad03-4a20-9bda-fd8466502b20")
+	)
+	(wire
+		(pts
+			(xy 55.88 109.22) (xy 77.47 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "167bd231-66a6-4fd9-b1fc-c8a4c96b7a00")
+	)
+	(wire
+		(pts
+			(xy 109.22 44.45) (xy 109.22 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3460a5f5-4429-4db9-815c-f72a22eafa1c")
+	)
+	(wire
+		(pts
+			(xy 128.27 76.2) (xy 157.48 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35ba7276-f006-4191-be72-58ec2558b9cd")
+	)
+	(wire
+		(pts
+			(xy 106.68 44.45) (xy 106.68 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a335bf7-b20e-4fae-a76c-9b403d3e7231")
+	)
+	(wire
+		(pts
+			(xy 162.56 116.84) (xy 162.56 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d7481f5-4cff-43b1-acf5-b8ce90627475")
+	)
+	(wire
+		(pts
+			(xy 128.27 78.74) (xy 157.48 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5025cd5e-997f-4bd5-8697-ff5fe611a54d")
+	)
+	(wire
+		(pts
+			(xy 55.88 106.68) (xy 77.47 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a61c8a2-c397-4f0b-974e-0b547904ce83")
+	)
+	(wire
+		(pts
+			(xy 128.27 63.5) (xy 157.48 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "616aac93-ca2e-47f4-91ee-a00fd352900a")
+	)
+	(wire
+		(pts
+			(xy 128.27 60.96) (xy 157.48 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758f461d-7bb2-41a0-a537-b29b96351e58")
+	)
+	(wire
+		(pts
+			(xy 237.49 77.47) (xy 237.49 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b30a554-f55c-4046-8e45-d1f67d1b2692")
+	)
+	(wire
+		(pts
+			(xy 128.27 71.12) (xy 157.48 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96992368-f410-4e57-9da6-8e0ef34a352c")
+	)
+	(wire
+		(pts
+			(xy 128.27 68.58) (xy 157.48 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebcb7e7-d8df-42eb-a91c-79a2aa898294")
+	)
+	(wire
+		(pts
+			(xy 128.27 73.66) (xy 157.48 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9bf9e53-1249-4630-87d1-a0cbb0f58325")
+	)
+	(wire
+		(pts
+			(xy 104.14 44.45) (xy 104.14 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba9233b0-2d54-49cc-b120-848a1a58532e")
+	)
+	(wire
+		(pts
+			(xy 55.88 104.14) (xy 77.47 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba949648-5599-4a6c-a138-3b13d0e2e3ce")
+	)
+	(wire
+		(pts
+			(xy 160.02 116.84) (xy 160.02 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c31037bc-c508-430b-ae5f-ea54be8ca392")
+	)
+	(wire
+		(pts
+			(xy 165.1 116.84) (xy 165.1 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed272650-3e2e-44f7-a815-7481fc6e1bfa")
+	)
+	(wire
+		(pts
+			(xy 128.27 66.04) (xy 157.48 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee442f2e-07f1-431c-bdaa-a8a8a361b6c4")
+	)
+	(wire
+		(pts
+			(xy 237.49 146.05) (xy 209.55 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef3b0eb7-8461-482c-970d-984d585d7b72")
+	)
+	(wire
+		(pts
+			(xy 55.88 111.76) (xy 77.47 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe80819c-7bc3-46ae-8d65-42a0b5dfffd0")
+	)
+	(sheet
+		(at 76.2 21.59)
+		(size 50.8 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0bd2f9ef-2236-46e9-9233-3355521b7857")
+		(property "Sheetname" "Temperature_sensing"
+			(at 76.2 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Temperature_sensing.kicad_sch"
+			(at 76.2 45.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "REG50" input
+			(at 104.14 44.45 270)
+			(uuid "a70b9223-116c-4086-9981-0512822f3efd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TS1+" input
+			(at 106.68 44.45 270)
+			(uuid "813c33a5-6feb-4ef1-a7aa-6c5cd820c92b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TS1-" input
+			(at 109.22 44.45 270)
+			(uuid "68ce300f-dee2-44a1-a089-b022c54de7b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 59.69)
+		(size 20.32 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3a62631a-e986-40b9-b748-e8c22c544c77")
+		(property "Sheetname" "Battery_Pack"
+			(at 35.56 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery_Pack.kicad_sch"
+			(at 35.56 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VC1" output
+			(at 55.88 109.22 0)
+			(uuid "88f67c70-c91c-4895-9b63-f705c0f43a05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CELL0-" output
+			(at 55.88 111.76 0)
+			(uuid "acca33b9-1b11-4683-a2bb-380c8eb2ff99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VC2" output
+			(at 55.88 106.68 0)
+			(uuid "d2ce6b55-a8a8-41d9-a623-984b4ee33649")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VC3" output
+			(at 55.88 104.14 0)
+			(uuid "44a24fd7-5e9f-4a70-a416-50e3852028a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 140.97)
+		(size 53.34 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4053c56b-641f-4d37-9250-69db01f598fd")
+		(property "Sheetname" "current_sensing"
+			(at 156.21 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sensing.kicad_sch"
+			(at 156.21 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ALERT_INA226" output
+			(at 160.02 140.97 90)
+			(uuid "cdb4e222-da31-4c0c-b51a-c7d6b38f9e7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 162.56 140.97 90)
+			(uuid "faa9552b-381a-40db-9651-e17b2d784c99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 165.1 140.97 90)
+			(uuid "a27ae3b4-4883-484a-92eb-82b7fb03df88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SH_OUT" output
+			(at 209.55 146.05 0)
+			(uuid "b6d51047-d9c0-4458-9325-54b14cdd9cb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 58.42)
+		(size 52.07 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "71129a1c-95c1-454b-98fb-709cd530ea3d")
+		(property "Sheetname" "MCU_STM32"
+			(at 157.48 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_STM32.kicad_sch"
+			(at 157.48 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ALERT_H" input
+			(at 157.48 60.96 180)
+			(uuid "60b52c12-abe7-4022-895c-bec0ebec9b04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS_SEL" output
+			(at 157.48 66.04 180)
+			(uuid "9098b512-6157-4699-8a97-3dd501001b25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRDY_INV" input
+			(at 157.48 63.5 180)
+			(uuid "ad5fd45e-06cf-40ad-a27e-56dbe1e145c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_H" input
+			(at 157.48 68.58 180)
+			(uuid "69024c51-3be1-48f6-bc8c-c7edeec2dd2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULT_INA266" input
+			(at 160.02 116.84 270)
+			(uuid "5ca9681b-be9b-47db-a506-79336ef5b9d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" input
+			(at 157.48 71.12 180)
+			(uuid "f18af4c6-7379-441d-9c89-97e5a3423953")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" output
+			(at 157.48 73.66 180)
+			(uuid "124931ae-2824-450b-a6ec-8fc359c28393")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 162.56 116.84 270)
+			(uuid "68447ea7-2461-4e0e-bb4a-efbe957e8c79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCLK" output
+			(at 157.48 76.2 180)
+			(uuid "8f11c8dd-5668-4763-bb0f-28183712dab9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 165.1 116.84 270)
+			(uuid "d95e0df3-6eb1-438e-8c21-26551998f9fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISC_EN" output
+			(at 209.55 69.85 0)
+			(uuid "16a99c84-a6af-43c9-9a05-68e05bdee57a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CONV" output
+			(at 157.48 78.74 180)
+			(uuid "22c49ad0-1cee-4f5a-b8ce-462b1bf8275f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220.98 59.69)
+		(size 55.88 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b05edf9d-4caf-40db-9f3a-aef3a3d2e97f")
+		(property "Sheetname" "Batter_Disconnect"
+			(at 220.98 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Batter_Disconnect.kicad_sch"
+			(at 220.98 78.0546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DISC_EN" input
+			(at 220.98 69.85 180)
+			(uuid "9f16509a-8cd6-45ff-b0c5-8f66155b8c4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SH_OUT" input
+			(at 237.49 77.47 270)
+			(uuid "d13a263d-5e13-4a31-a618-c7a46c847709")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.03 20.32)
+		(size 25.4 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b7121dde-5781-4e1d-8d80-e87023312825")
+		(property "Sheetname" "Power_Supp"
+			(at 240.03 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_Supp.kicad_sch"
+			(at 240.03 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 77.47 59.69)
+		(size 50.8 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c9e819fb-194f-4edf-b8a1-63a3339a1f40")
+		(property "Sheetname" "Sensor_Interface"
+			(at 77.47 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Interface.kicad_sch"
+			(at 77.47 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VC1" input
+			(at 77.47 109.22 180)
+			(uuid "f99ddd90-9523-4fdf-86a9-51e4e544be2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CELL0-" input
+			(at 77.47 111.76 180)
+			(uuid "49bcb403-39e6-4274-9bfd-2dcd9469eb4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VC2" input
+			(at 77.47 106.68 180)
+			(uuid "b00392e7-7f6b-403a-93b1-1d9fc83e6a1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ALERT_H" output
+			(at 128.27 60.96 0)
+			(uuid "7dcf3e8d-cc57-4695-96d5-3a79e554a6b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CS_SEL" input
+			(at 128.27 66.04 0)
+			(uuid "d4ee5b05-03a9-4111-907e-da17c61ecd1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRDY_INV" output
+			(at 128.27 63.5 0)
+			(uuid "61220488-8215-4b81-bc06-a2a2f26efb08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_H" output
+			(at 128.27 68.58 0)
+			(uuid "e5fd64b1-c1e3-43ff-b6da-893fa1a0db1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MISO" output
+			(at 128.27 71.12 0)
+			(uuid "50f24f7a-c779-4862-9547-74e3a3bf6f48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MOSI" input
+			(at 128.27 73.66 0)
+			(uuid "daa39661-ab67-4657-9cfe-2f3c9fcfdd70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REG50" output
+			(at 104.14 59.69 90)
+			(uuid "e66d8d65-6f3a-406f-bf4e-15793b94323c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCLK" input
+			(at 128.27 76.2 0)
+			(uuid "024cecb5-3bf1-4dcb-8c18-0f467f35900d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TS1+" output
+			(at 106.68 59.69 90)
+			(uuid "a61b0dae-937e-4b1f-9271-47a5bb8577f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TS1-" output
+			(at 109.22 59.69 90)
+			(uuid "806efab9-70f6-4320-9d22-8e37cf58971a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VC3" input
+			(at 77.47 104.14 180)
+			(uuid "5c406cb2-283c-44da-85ed-702b71d18662")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CONV" input
+			(at 128.27 78.74 0)
+			(uuid "35bd36c1-6573-4de2-a636-ae4457533085")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "BMS_SHEMATIC"
+				(path "/102d558f-e957-4fe0-80d2-bf1f87bf2ce9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
